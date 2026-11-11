@@ -30,8 +30,49 @@ object RecipientContactsTestCase : TestCase("recipient_contacts") {
       }
     )
 
+    // A shared name should only be present when the contact has no other name (profile name,
+    // system name, username, or nickname), so the shared name is a oneOf against those.
+    val (namesGenerator, sharedNameGenerator) = oneOf(
+      Generators.permutation<Any?> {
+        frames += Contact(
+          username = someNullableUsername(),
+          profileGivenName = some(Generators.firstNames().nullable()),
+          profileFamilyName = some(Generators.lastNames().nullable()),
+          nickname = Generators.permutation<Contact.Name> {
+            frames += Contact.Name(
+              given = some(Generators.firstNames()),
+              family = some(Generators.lastNames().plus(""))
+            )
+          }.nullable().let { some(it) },
+          systemGivenName = some(Generators.firstNames(count = 4).plus("")),
+          systemFamilyName = some(Generators.lastNames(count = 3).plus("")),
+          systemNickname = some(Generators.firstNames(count = 5).plus(""))
+        )
+      },
+      Generators.permutation<Any?> {
+        // A shared name with both names empty is invalid, so ensure that at least one
+        // of the fields has a non-empty string.
+        val givenGenerator = Generators.list("", SeededRandom.lipsum.firstName, SeededRandom.lipsum.firstName)
+        val familyGenerator = Generators.list(SeededRandom.lipsum.lastName, "", SeededRandom.lipsum.lastName)
+
+        frames += Contact.Name(
+          given = some(givenGenerator),
+          family = some(familyGenerator)
+        )
+      }
+    )
+    val names: Contact? = someOneOf(namesGenerator)
+    val sharedName: Contact.Name? = someOneOf(sharedNameGenerator)
+
     val identityKey: ByteArray? = some(Generators.identityKeys().nullable())
-    val isBlocked = someBoolean()
+    // A contact can't be both blocked and have profile sharing enabled.
+    val (isBlocked, profileSharing) = some(
+      Generators.list(
+        Pair(false, false),
+        Pair(false, true),
+        Pair(true, false)
+      )
+    )
     val blockedAt = someTimestamp()
 
     frames += Frame(
@@ -40,43 +81,28 @@ object RecipientContactsTestCase : TestCase("recipient_contacts") {
         contact = Contact(
           aci = someUuid().toByteArray().toByteString(),
           pni = someUuid().toByteArray().toByteString(),
-          username = someNullableUsername(),
+          username = names?.username,
           e164 = someE164(),
           blocked = isBlocked,
           visibility = someEnum(Contact.Visibility::class.java),
           registered = someOneOf(registered),
           notRegistered = someOneOf(notRegistered),
           profileKey = someNullableBytes(32)?.toByteString(),
-          profileSharing = someBoolean(),
-          profileGivenName = some(Generators.firstNames().nullable()),
-          profileFamilyName = some(Generators.lastNames().nullable()),
+          profileSharing = profileSharing,
+          profileGivenName = names?.profileGivenName,
+          profileFamilyName = names?.profileFamilyName,
           hideStory = someBoolean(),
           identityKey = identityKey?.toByteString(),
           identityState = someEnum(Contact.IdentityState::class.java).takeIf { identityKey != null } ?: Contact.IdentityState.DEFAULT,
-          nickname = Generators.permutation<Contact.Name> {
-            frames += Contact.Name(
-              given = some(Generators.firstNames()),
-              family = some(Generators.lastNames().plus(""))
-            )
-          }.nullable().let { some(it) },
+          nickname = names?.nickname,
           note = some(Generators.textBody().plus("")),
-          systemGivenName = some(Generators.firstNames(count = 4).plus("")),
-          systemFamilyName = some(Generators.lastNames(count = 3).plus("")),
-          systemNickname = some(Generators.firstNames(count = 5).plus("")),
+          systemGivenName = names?.systemGivenName ?: "",
+          systemFamilyName = names?.systemFamilyName ?: "",
+          systemNickname = names?.systemNickname ?: "",
           avatarColor = someEnum(AvatarColor::class.java),
           keyTransparencyData = someNullableBytes(64)?.toByteString(),
           blockedAtTimestamp = if (isBlocked) blockedAt else 0,
-          sharedName = Generators.permutation<Contact.Name> {
-            // A shared name with both names empty is invalid, so ensure that at least one
-            // of the fields has a non-empty string.
-            val givenGenerator = Generators.list("", SeededRandom.lipsum.firstName, SeededRandom.lipsum.firstName)
-            val familyGenerator = Generators.list(SeededRandom.lipsum.lastName, "", SeededRandom.lipsum.lastName)
-
-            frames += Contact.Name(
-              given = some(givenGenerator),
-              family = some(familyGenerator)
-            )
-          }.nullable().let { some(it) }
+          sharedName = sharedName
         )
       )
     )

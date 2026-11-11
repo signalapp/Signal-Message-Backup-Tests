@@ -116,17 +116,16 @@ Frame {
 Frame {
   recipient = Recipient {
     contact = Contact {
-      aci = <0c62af2f006949728cb0c467e5766956>
+      aci = <36cf3c37ea62432789ad4a1d0963541b>
       avatarColor = AvatarColor.A100
-      blocked = true
-      e164 = 15465550139
+      e164 = 17985550148
       identityState = IdentityState.DEFAULT
-      note = "utinam sapien tristique"
-      pni = <90547617739c48bc8b342a387b5f0c5c>
+      note = "offendit omittam definitiones malesuada tibique eripuit"
+      pni = <509c178eac0d4cea8f94f8b5a051cd2d>
       registered = Registered {}
-      systemFamilyName = "Brown"
-      systemGivenName = "Freddy"
-      systemNickname = "Leslie"
+      systemFamilyName = "Horn"
+      systemGivenName = "Virginia"
+      systemNickname = "Marco"
       visibility = Visibility.VISIBLE
     }
     id = 4

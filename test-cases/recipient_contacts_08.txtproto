@@ -116,22 +116,22 @@ Frame {
 Frame {
   recipient = Recipient {
     contact = Contact {
-      aci = <0c62af2f006949728cb0c467e5766956>
+      aci = <36cf3c37ea62432789ad4a1d0963541b>
       avatarColor = AvatarColor.A180
       blocked = true
-      blockedAtTimestamp = 1840262345202
-      e164 = 15465550139
+      blockedAtTimestamp = 1723922192383
+      e164 = 17985550148
       identityState = IdentityState.DEFAULT
-      nickname = Name {
-        family = "Knapp"
-        given = "Marco"
-      }
-      note = "utinam sapien tristique"
-      pni = <90547617739c48bc8b342a387b5f0c5c>
+      note = "offendit omittam definitiones malesuada tibique eripuit"
+      pni = <509c178eac0d4cea8f94f8b5a051cd2d>
       registered = Registered {}
-      systemFamilyName = "Brown"
-      systemGivenName = "Felicia"
-      systemNickname = "Eddy"
+      sharedName = Name {
+        family = "Randolph"
+        given = "Donovan"
+      }
+      systemFamilyName = ""
+      systemGivenName = ""
+      systemNickname = ""
       visibility = Visibility.HIDDEN_MESSAGE_REQUEST
     }
     id = 4
