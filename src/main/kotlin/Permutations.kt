@@ -299,6 +299,16 @@ private class CallLinkRootKeyGenerator : Generator<ByteArray> {
   }
 }
 
+private class FavoriteStickerGenerator : Generator<FavoriteStickerList.FavoriteSticker> {
+  override val minSize: Int = 1
+  override fun next(): FavoriteStickerList.FavoriteSticker = FavoriteStickerList.FavoriteSticker(
+    packId = SeededRandom.bytes(16).toByteString(),
+    packKey = SeededRandom.bytes(32).toByteString(),
+    stickerId = SeededRandom.int(1, 32),
+    favoritedAtTimestamp = SeededRandom.long(lower = 1659383695000, upper = 1911844456000)
+  )
+}
+
 object Generators {
   fun strings(): Generator<String> = Generators.list("", SeededRandom.string(), SeededRandom.string())
   fun nonEmptyStrings(): Generator<String> = Generators.list(SeededRandom.string(), SeededRandom.string())
@@ -326,6 +336,7 @@ object Generators {
   fun uuids(): Generator<UUID> = UuidGenerator()
   fun cdnNumbers(): Generator<Int> = Generators.list(0, 2, 3)
   fun emails(): Generator<String> = Generators.list("${SeededRandom.lipsum.firstName}@${SeededRandom.lipsum.lastName}.com", "${SeededRandom.string()}@${SeededRandom.string()}.org")
+  fun favoriteStickers(): Generator<FavoriteStickerList.FavoriteSticker> = FavoriteStickerGenerator()
 
   /**
    * Waveform/duration pairs for audio attachments. Both are derived from the

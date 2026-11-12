@@ -65,7 +65,8 @@ val ALL_TEST_CASES = listOf(
   ChatItemPollTerminateUpdateTestCase,
   ChatItemPinMessageTestCase,
   ChatItemPinMessageUpdateTestCase,
-  ChatItemAdminDeletedTestCase
+  ChatItemAdminDeletedTestCase,
+  FavoriteStickerListTestCase
 )
 
 fun main(args: Array<String>) {

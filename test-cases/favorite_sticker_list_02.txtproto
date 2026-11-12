@@ -1,0 +1,181 @@
+// This file was auto-generated! It's only meant to show you what's in the .binproto. Do not edit!
+
+BackupInfo {
+  backupTimeMs = 1715636551000
+  currentAppVersion = "FooClient 2.0.0"
+  debugInfo = <>
+  firstAppVersion = "FooClient 1.0.0"
+  mediaRootBackupKey = <8fba3ce1946b78a4ca0d9229ddb050a12702072309d6574ae12451269e5fdbb2>
+  version = 1
+}
+
+Frame {
+  account = AccountData {
+    accountSettings = AccountSettings {
+      allowAutomaticKeyVerification = true
+      appTheme = AppTheme.SYSTEM
+      autoDownloadSettings = AutoDownloadSettings {
+        audio = AutoDownloadOption.WIFI_AND_CELLULAR
+        documents = AutoDownloadOption.WIFI
+        images = AutoDownloadOption.WIFI_AND_CELLULAR
+        video = AutoDownloadOption.WIFI
+      }
+      callsUseLessDataSetting = CallsUseLessDataSetting.NEVER
+      customChatColors = [
+        CustomChatColor {
+          id = 1
+          solid = -16777216
+        },
+        CustomChatColor {
+          id = 2
+          solid = -65536
+        },
+        CustomChatColor {
+          id = 3
+          solid = -16711936
+        }
+      ]
+      defaultSentMediaQuality = SentMediaQuality.STANDARD
+      displayBadgesOnProfile = true
+      hasCompletedUsernameOnboarding = true
+      hasSeenGroupStoryEducationSheet = true
+      hasSetMyStoriesPrivacy = true
+      hasViewedOnboardingStory = true
+      keepMutedChatsArchived = true
+      linkPreviews = true
+      notDiscoverableByPhoneNumber = true
+      notifyForMentionsIfMuted = true
+      notifyForRepliesIfMuted = true
+      phoneNumberSharingMode = PhoneNumberSharingMode.NOBODY
+      preferContactAvatars = true
+      preferredReactionEmoji = [
+        "a",
+        "b",
+        "c"
+      ]
+      reactionNotifications = true
+      readReceipts = true
+      sealedSenderIndicators = true
+      showUnreadReminders = true
+      storiesDisabled = true
+      storyViewReceiptsEnabled = true
+      typingIndicators = true
+      universalExpireTimerSeconds = 3600
+      unreadBadgeType = UnreadBadgeType.UNREAD_MESSAGES
+    }
+    avatarUrlPath = ""
+    bioEmoji = ""
+    bioText = ""
+    donationSubscriberData = SubscriberData {
+      currencyCode = "USD"
+      manuallyCancelled = true
+      subscriberId = <ecbb68c734331a2ea333cda747c98c4553652261582b4fce5ae0dea84dce6519>
+    }
+    familyName = "Fett"
+    givenName = "Boba"
+    profileKey = <610291abedc34249489da39a31c9a5cd99cdd26ff58732e268e357ee0075d9d8>
+    svrPin = ""
+    username = "boba_fett.66"
+    usernameLink = UsernameLink {
+      color = Color.OLIVE
+      entropy = <65675c73d00eb01005e3bb7c4a47f296cb6554f78981238815e915d824fd2e93>
+      serverId = <61c101a200d5421789c20518d8497af0>
+    }
+  }
+}
+
+Frame {
+  recipient = Recipient {
+    id = 1
+    self = Self {
+      avatarColor = AvatarColor.A210
+    }
+  }
+}
+
+Frame {
+  recipient = Recipient {
+    id = 2
+    releaseNotes = ReleaseNotes {}
+  }
+}
+
+Frame {
+  recipient = Recipient {
+    distributionList = DistributionListItem {
+      distributionId = <00000000000000000000000000000000>
+      distributionList = DistributionList {
+        name = ""
+        privacyMode = PrivacyMode.ALL
+      }
+    }
+    id = 3
+  }
+}
+
+Frame {
+  favoriteStickerList = FavoriteStickerList {
+    favoriteSticker = [
+      FavoriteSticker {
+        favoritedAtTimestamp = 1840262345202
+        packId = <2cc2b48c50aefe53b3974ed91e6b4ea9>
+        packKey = <e77bcc2f537f0b02efe86030ac2c315346a8f5dcc0a79602f9a51310c8eed988>
+        stickerId = 6
+      },
+      FavoriteSticker {
+        favoritedAtTimestamp = 1787957316575
+        packId = <2faf620c7229690068c4b09c566976e5>
+        packKey = <bce89c73382a342b5c0c5f7b97527985b715cd4f8972f4289e11b22e3bd72e51>
+        stickerId = 29
+      },
+      FavoriteSticker {
+        favoritedAtTimestamp = 1876312785532
+        packId = <e00e43771d8bb3f9031ee7c9761a278e>
+        packKey = <7b4eb31e73d6d28780f6e1c9dbd14b48236d757f2705f484ddf99c482342c641>
+        stickerId = 27
+      },
+      FavoriteSticker {
+        favoritedAtTimestamp = 1727080952861
+        packId = <5499ec295fa73d1eca46d29f861af10f>
+        packKey = <84290aa03422f16e9e293e6982b87e2036106eec0da607bfe85604e4e3670f77>
+        stickerId = 8
+      },
+      FavoriteSticker {
+        favoritedAtTimestamp = 1718593803666
+        packId = <b4fffb255879953e257ab94747b56ae5>
+        packKey = <97f2d8ea602ae6c88bffbb6878d9cd54434bca72346a5ff97c318292bd6e73ff>
+        stickerId = 22
+      },
+      FavoriteSticker {
+        favoritedAtTimestamp = 1807052905030
+        packId = <f871f8839a9ce2d8d36859b9d0b6d25a>
+        packKey = <59872972fc853ca658a12027e42941e2e1f45a96bc4c7227ad0710860c22bad9>
+        stickerId = 6
+      },
+      FavoriteSticker {
+        favoritedAtTimestamp = 1843708745399
+        packId = <342ae035ddbe7fe465fdb345d9345fdc>
+        packKey = <b00738e125ef73707c0a1a54a78a536a99eb27976fb2a59dcf3429a08f357899>
+        stickerId = 20
+      },
+      FavoriteSticker {
+        favoritedAtTimestamp = 1859306524956
+        packId = <080db8f45d04641dda741f81140efe70>
+        packKey = <d5e0f3b49a458da0d95fde0154d933c20d1a04ced92499f547a5942e97130bcd>
+        stickerId = 21
+      },
+      FavoriteSticker {
+        favoritedAtTimestamp = 1820168225219
+        packId = <d2dda82a4ffea322fd2aa72b0a038863>
+        packKey = <8486f4196b6e656c0977166fd3faf51e18e707cf7cb4446159fb651a953525dd>
+        stickerId = 21
+      },
+      FavoriteSticker {
+        favoritedAtTimestamp = 1810531568155
+        packId = <15d4adbdf6985c94b6633322a1ff1c97>
+        packKey = <7027634ab98b2bedfeba4948ff5ee0b3877862d96ce3c17322ad4bfac6e10859>
+        stickerId = 8
+      }
+    ]
+  }
+}
