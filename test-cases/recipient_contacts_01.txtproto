@@ -116,10 +116,10 @@ Frame {
 Frame {
   recipient = Recipient {
     contact = Contact {
-      aci = <36cf3c37ea62432789ad4a1d0963541b>
+      aci = <509c178eac0d4cea8f94f8b5a051cd2d>
       avatarColor = AvatarColor.A110
-      e164 = 447700900517
-      hideStory = true
+      e164 = 447700900131
+      hiddenAtTimestamp = 1909604855603
       identityKey = <0531e2a12cfad6f939e88ac2b05ec5a42b5de6d37168e8b9729d2b10c259f8fc1c>
       identityState = IdentityState.VERIFIED
       keyTransparencyData = <46f29c9b679db1bca4c0c97e9983986201c65001bb7bc8acec00723d47db44d61270a0dc3ef0b2b677d4e0eeaf3371028a04ed7271a429e076b8d33fcc659540>
@@ -129,10 +129,10 @@ Frame {
       }
       notRegistered = NotRegistered {}
       note = "posidonium graeci class ignota nominavi tincidunt vidisse iaculis"
-      pni = <509c178eac0d4cea8f94f8b5a051cd2d>
+      pni = <f36df626bdf143e4889c19f13621a9f4>
       profileFamilyName = "Burke"
       profileGivenName = "Dorthy"
-      profileKey = <8cfcf2491a96e707c00259c7264eb5417dfb20d9de3b2c342e2771dbc69f3f56>
+      profileKey = <7dfb20d9de3b2c342e2771dbc69f3f56cf981fd64acc5040d64ea836f23a4ce2>
       profileSharing = true
       systemFamilyName = "Banks"
       systemGivenName = "Gale"

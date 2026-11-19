@@ -116,14 +116,16 @@ Frame {
 Frame {
   recipient = Recipient {
     contact = Contact {
-      aci = <36cf3c37ea62432789ad4a1d0963541b>
+      aci = <509c178eac0d4cea8f94f8b5a051cd2d>
       avatarColor = AvatarColor.A180
       blocked = true
       blockedAtTimestamp = 1723922192383
-      e164 = 17985550148
+      e164 = 12665550137
+      hiddenAtTimestamp = 1771174681085
+      hideStory = true
       identityState = IdentityState.DEFAULT
-      note = "offendit omittam definitiones malesuada tibique eripuit"
-      pni = <509c178eac0d4cea8f94f8b5a051cd2d>
+      note = "tibique eripuit"
+      pni = <f36df626bdf143e4889c19f13621a9f4>
       registered = Registered {}
       sharedName = Name {
         family = "Randolph"

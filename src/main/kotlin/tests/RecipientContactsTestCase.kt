@@ -74,6 +74,8 @@ object RecipientContactsTestCase : TestCase("recipient_contacts") {
       )
     )
     val blockedAt = someTimestamp()
+    val visibility = someEnum(Contact.Visibility::class.java)
+    val hiddenAt = someTimestamp()
 
     frames += Frame(
       recipient = Recipient(
@@ -84,7 +86,7 @@ object RecipientContactsTestCase : TestCase("recipient_contacts") {
           username = names?.username,
           e164 = someE164(),
           blocked = isBlocked,
-          visibility = someEnum(Contact.Visibility::class.java),
+          visibility = visibility,
           registered = someOneOf(registered),
           notRegistered = someOneOf(notRegistered),
           profileKey = someNullableBytes(32)?.toByteString(),
@@ -102,7 +104,8 @@ object RecipientContactsTestCase : TestCase("recipient_contacts") {
           avatarColor = someEnum(AvatarColor::class.java),
           keyTransparencyData = someNullableBytes(64)?.toByteString(),
           blockedAtTimestamp = if (isBlocked) blockedAt else 0,
-          sharedName = sharedName
+          sharedName = sharedName,
+          hiddenAtTimestamp = if (visibility != Contact.Visibility.VISIBLE) hiddenAt else 0
         )
       )
     )

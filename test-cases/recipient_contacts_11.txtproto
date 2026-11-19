@@ -116,12 +116,12 @@ Frame {
 Frame {
   recipient = Recipient {
     contact = Contact {
-      aci = <36cf3c37ea62432789ad4a1d0963541b>
+      aci = <509c178eac0d4cea8f94f8b5a051cd2d>
       avatarColor = AvatarColor.A210
       blocked = true
       blockedAtTimestamp = 1723922192383
-      e164 = 447700900517
-      hideStory = true
+      e164 = 447700900131
+      hiddenAtTimestamp = 1771174681085
       identityKey = <05dee2f65c1c9a51a0f5667a56aca18c43e56684e6719dfffa904591dcb227971f>
       identityState = IdentityState.UNVERIFIED
       keyTransparencyData = <46f29c9b679db1bca4c0c97e9983986201c65001bb7bc8acec00723d47db44d61270a0dc3ef0b2b677d4e0eeaf3371028a04ed7271a429e076b8d33fcc659540>
@@ -133,10 +133,10 @@ Frame {
         unregisteredTimestamp = 1695248715439
       }
       note = ""
-      pni = <509c178eac0d4cea8f94f8b5a051cd2d>
+      pni = <f36df626bdf143e4889c19f13621a9f4>
       profileFamilyName = "Gaines"
       profileGivenName = "Kelley"
-      profileKey = <8cfcf2491a96e707c00259c7264eb5417dfb20d9de3b2c342e2771dbc69f3f56>
+      profileKey = <7dfb20d9de3b2c342e2771dbc69f3f56cf981fd64acc5040d64ea836f23a4ce2>
       systemFamilyName = "Irwin"
       systemGivenName = "Pamela"
       systemNickname = "Mia"

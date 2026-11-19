@@ -116,9 +116,11 @@ Frame {
 Frame {
   recipient = Recipient {
     contact = Contact {
-      aci = <36cf3c37ea62432789ad4a1d0963541b>
+      aci = <509c178eac0d4cea8f94f8b5a051cd2d>
       avatarColor = AvatarColor.A200
-      e164 = 17985550148
+      e164 = 12665550137
+      hiddenAtTimestamp = 1909604855603
+      hideStory = true
       identityKey = <05921917e2011c5cdb846a4910c8c0517e6becd9f55c75781179a58a6f4ea0211c>
       identityState = IdentityState.VERIFIED
       nickname = Name {
@@ -129,7 +131,7 @@ Frame {
         unregisteredTimestamp = 1833527071192
       }
       note = "noster salutatus vituperatoribus causae quaestio"
-      pni = <509c178eac0d4cea8f94f8b5a051cd2d>
+      pni = <f36df626bdf143e4889c19f13621a9f4>
       profileFamilyName = "Burke"
       profileGivenName = "Dorthy"
       profileSharing = true
