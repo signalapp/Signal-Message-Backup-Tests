@@ -107,7 +107,8 @@ object ChatItemGroupChangeChatUpdateTestCase : TestCase("chat_item_group_change_
       Generators.permutation {
         frames += GroupMemberRemovedUpdate(
           removerAci = StandardFrames.SELF_ACI.toByteString(),
-          removedAci = some(groupMembersExcludingSelfGenerator())
+          removedAci = some(groupMembersExcludingSelfGenerator()),
+          deleteData = someBoolean()
         )
       },
       // selfInvitedToGroupUpdateGenerator,
@@ -271,7 +272,8 @@ object ChatItemGroupChangeChatUpdateTestCase : TestCase("chat_item_group_change_
       // groupTerminateChangeUpdateGenerator
       Generators.permutation {
         frames += GroupTerminateChangeUpdate(
-          updaterAci = some(groupMembersIncludingSelfGenerator())
+          updaterAci = some(groupMembersIncludingSelfGenerator()),
+          deleteData = someBoolean()
         )
       }
     )

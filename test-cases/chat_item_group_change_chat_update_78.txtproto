@@ -263,14 +263,14 @@ Frame {
   chatItem = ChatItem {
     authorId = 1
     chatId = 3
-    dateSent = 1810531568155
+    dateSent = 1747755299734
     directionless = DirectionlessMessageDetails {}
     updateMessage = ChatUpdateMessage {
       groupChange = GroupChangeChatUpdate {
         updates = [
           Update {
             groupExpirationTimerUpdate = GroupExpirationTimerUpdate {
-              expiresInMs = 998968000
+              expiresInMs = 85875000
               updaterAci = <000a11ce000040008000000000000001>
             }
           }

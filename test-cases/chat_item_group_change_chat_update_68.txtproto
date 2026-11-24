@@ -263,14 +263,14 @@ Frame {
   chatItem = ChatItem {
     authorId = 1
     chatId = 3
-    dateSent = 1810531568155
+    dateSent = 1747755299734
     directionless = DirectionlessMessageDetails {}
     updateMessage = ChatUpdateMessage {
       groupChange = GroupChangeChatUpdate {
         updates = [
           Update {
             groupV2MigrationInvitedMembersUpdate = GroupV2MigrationInvitedMembersUpdate {
-              invitedMembersCount = 1
+              invitedMembersCount = 4
             }
           }
         ]

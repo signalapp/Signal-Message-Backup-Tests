@@ -23,6 +23,7 @@ val ALL_TEST_CASES = listOf(
   RecipientSelfTestCase,
   RecipientContactsTestCase,
   RecipientGroupsTestCase,
+  RecipientGroupsDeletedTombstoneTestCase,
   RecipientDistributionListTestCase,
   RecipientCallLinkTestCase,
   StickerPackTestCase,
