@@ -116,6 +116,7 @@ Frame {
 Frame {
   recipient = Recipient {
     group = Group {
+      avatarColor = AvatarColor.A100
       deletedTombstone = true
       masterKey = <2cc2b48c50aefe53b3974ed91e6b4ea924f9baa8e77bcc2f537f0b02efe86030>
       snapshot = GroupSnapshot {
@@ -130,5 +131,13 @@ Frame {
       storySendMode = StorySendMode.DEFAULT
     }
     id = 10
+  }
+}
+
+Frame {
+  chat = Chat {
+    expireTimerVersion = 1
+    id = 1
+    recipientId = 10
   }
 }

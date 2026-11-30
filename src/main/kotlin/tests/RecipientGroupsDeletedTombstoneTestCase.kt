@@ -15,9 +15,11 @@ object RecipientGroupsDeletedTombstoneTestCase : TestCase("recipient_groups_dele
   override fun PermutationScope.execute() {
     frames += StandardFrames.MANDATORY_FRAMES
 
+    val groupRecipientId = 10L
+
     frames += Frame(
       recipient = Recipient(
-        id = 10L,
+        id = groupRecipientId,
         group = Group(
           masterKey = someBytes(32).toByteString(),
           deletedTombstone = true,
@@ -27,8 +29,17 @@ object RecipientGroupsDeletedTombstoneTestCase : TestCase("recipient_groups_dele
             ),
             version = somePositiveInt(),
             terminated = someBoolean()
-          )
+          ),
+          avatarColor = someEnum(AvatarColor::class.java)
         )
+      )
+    )
+
+    frames += Frame(
+      chat = Chat(
+        id = 1,
+        recipientId = groupRecipientId,
+        expireTimerVersion = 1
       )
     )
   }
